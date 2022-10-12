@@ -136,7 +136,8 @@ Es un sensor electroquímicos y varia su resistencia al exponerse a determinados
 
 ![image](https://user-images.githubusercontent.com/111095716/194630026-44e742eb-0f7b-4502-8f3a-fc2f07ee0b19.png)
 
-**Montaje**
+**Video:**
+https://www.youtube.com/watch?v=E9kbm4r4ObY&t=10s&ab_channel=JuanJoseMartinezParr
 
 ## Conclusiones
 
