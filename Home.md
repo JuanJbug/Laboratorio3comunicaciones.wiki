@@ -51,9 +51,11 @@ si se supera cierto límite de gas en el ambiente.
 
 ## Conceptos teóricos
 
-**IOT: ** es una de las tecnologías más importantes del siglo XXI. Ahora que podemos conectar objetos cotidianos, electrodomésticos, coches, termostatos, monitores de bebés, a Internet a través de dispositivos integrados, es posible una comunicación fluida entre personas, procesos y cosas.
+**IOT:** es una de las tecnologías más importantes del siglo XXI. Ahora que podemos conectar objetos cotidianos, electrodomésticos, coches, termostatos, monitores de bebés, a Internet a través de dispositivos integrados, es posible una comunicación fluida entre personas, procesos y cosas.
 
 Mediante la informática de bajo costo, la nube, big data, analítica y tecnologías móviles, las cosas físicas pueden compartir y recopilar datos con una mínima intervención humana. En este mundo hiperconectado, los sistemas digitales pueden grabar, supervisar y ajustar cada interacción entre las cosas conectadas. El mundo físico y el digital van de la mano y cooperan entre sí.[7]
+
+![image](https://user-images.githubusercontent.com/111095716/195248385-99a9dbfc-5cde-4b81-ab5c-b2f3fd4d94ca.png)
 
 Ventajas:
 >Accede a la tecnología de sensores de bajo costo y potencia. 
@@ -66,22 +68,45 @@ Ventajas:
 
 >Inteligencia artificial (IA) conversacional. 
 
-**Wifi: **
+**Wifi:**
 Es simplemente una conexión a Internet que se comparte con varios dispositivos en una casa o negocio a través de un enrutador inalámbrico. El enrutador se conecta directamente al módem de Internet y funciona como un hub para transmitir la señal de Internet a todos los dispositivos habilitados para Wi-Fi. Esto te da flexibilidad para estar conectado a Internet siempre que estés dentro del área de cobertura de la red.[8]
 
-**Comunicación serial: **
+![image](https://user-images.githubusercontent.com/111095716/195248505-a1dba8e1-f540-4659-a2ef-7ad54839263b.png)
 
-**Protocolo MQTT: **
+**Comunicación serial:** se puede definir como interfaces serie transmiten sus datos un bit a la vez. Estas interfaces pueden operar con tan solo un cable, por lo general nunca más de cuatro. [9]
+
+![image](https://user-images.githubusercontent.com/111095716/195248806-9928a738-f63a-4ed1-bb84-a6cd5a709600.png)
+
+**Protocolo MQTT:**
+Telemetry Transport, aunque en primer lugar fue conocido como Message Queing Telemetry Transport. Es un protocolo de comunicación máquina a máquina de tipo mensaje de cola, similar a la comunicación serial. Está basado en la pila TCP/IP como base para la comunicación. En el caso de MQTT cada conexión se mantiene abierta y se "reutiliza" en cada comunicación. Es una diferencia, por ejemplo, a una petición HTTP 1.0 donde cada transmisión se realiza a través de conexión.[10] Conocido como servicio de mensajería push con patrón publicador/suscriptor, como se puede apreciar en el siguiente esquema.
+
+![image](https://user-images.githubusercontent.com/111095716/195249589-66b4ab0a-6e21-4a31-9351-beaf3a0badf2.png)
 
 ## Materiales
 
-**Procesador ESP32:** 
+**Procesador ESP32:** dulo ESP32 es una solución de Wi-Fi/Bluetooth todo en uno, integrada y certificada que proporciona no solo la radio inalámbrica, sino también un procesador integrado con interfaces para conectarse con varios periféricos. El procesador en realidad tiene dos núcleos de procesamiento cuyas frecuencias operativas pueden controlarse independientemente entre 80 megahercios (MHz) y 240 MHz. Los periféricos del procesador facilitan la conexión a una variedad de interfaces externas como:[11]
 
-**Pin de alta resolución: **
+![image](https://user-images.githubusercontent.com/111095716/195250173-f9e8cc55-45c6-48cd-8cb5-4739bfbe0cb5.png)
 
-**Detector de gases MQ135: **
+>Interfaz periférica serial (SPI)
 
-** Ubidots: **
+>I2C
+
+>Transmisor receptor asíncrono universal (UART)
+
+>I2S
+
+>Ethernet
+
+>Tarjetas SD
+
+>Interfaces táctiles y capacitivas
+
+**Detector de gases MQ135:**
+Es un sensor electroquímicos y varia su resistencia al exponerse a determinados gases. Su interior está formado por un calentador que es el encargado de aumentar la temperatura interna. Gracias a ello el sensor reacciona con los gases provocando un cambio en el valor de la resistencia. [12]
+
+![image](https://user-images.githubusercontent.com/111095716/195250443-81e7dc07-7127-4709-9155-f715a9f0bdbd.png)
+
 
 **Arduino:** posee tanto un software como hardware, ya que es un instrumento que va relacionado con una plataforma electrónica de código abierto utilizada para la creación de proyectos de la misma área. [5] El hardware está compuesto por una placa física programable y cables especiales para su uso. que transmitirá los datos al ordenador. Son caracterizadas por leer entradas, en el caso de esta práctica de sensores, o datos ingresados por el usuario.
 > ![image](https://user-images.githubusercontent.com/111095716/184413530-75a08adf-509e-4c3d-a976-a23a1cb9c803.png)
@@ -136,6 +161,14 @@ E. Nieto, “Resistencias shunt. Qué son, cómo funcionan, y por qué debes con
 ‌
 ‌>[7] “¿Qué es el Internet de las cosas (IoT)?,” Oracle.com, 2014. https://www.oracle.com/co/internet-of-things/what-is-iot/ (accessed Oct. 07, 2022).
 ‌
-‌>[8]“¿Qué es Wi-Fi? | Definición, significado y explicación | Verizon Fios,” Verizon.com, 2020. https://espanol.verizon.com/info/definitions/wifi/ (accessed Oct. 07, 2022).
+‌>[8] “¿Qué es Wi-Fi? | Definición, significado y explicación | Verizon Fios,” Verizon.com, 2020. https://espanol.verizon.com/info/definitions/wifi/ (accessed Oct. 07, 2022).
+‌
+>[9] ecarletti, “¿Qué es la comunicación serie? | Robots Didácticos,” Robots-argentina.com.ar, Jun. 20, 2020. https://robots-argentina.com.ar/didactica/que-es-la-comunicacion-serie/ (accessed Oct. 12, 2022).
+
+>[10] GitHub, “¿Qué es MQTT? Su importancia como protocolo IoT,” Luis Llamas, Apr. 17, 2019. https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/ (accessed Oct. 12, 2022).
+‌
+>[11] J. Beningo, “Cómo seleccionar y usar el módulo ESP32 con Wi-Fi/Bluetooth adecuado para una aplicación de IoT industrial,” Digi-Key Electronics, Jan. 21, 2020. https://www.digikey.com/es/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module (accessed Oct. 12, 2022).
+‌
+‌>[12] Createc3D, “Kit de sensores de gas MQ para Arduino,” CREATEC4 S.C.A., 2022. https://createc3d.com/es/productos/1288-kit-sensores-de-gas-mq.html (accessed Oct. 12, 2022).
 ‌
 ‌
