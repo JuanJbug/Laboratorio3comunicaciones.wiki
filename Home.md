@@ -161,6 +161,7 @@ Redacción, “Protoboard,” Descubrearduino.com, Mar. 09, 2020. https://descub
 >[6]
 “Sensor de Temperatura analógico LM35,” Naylamp Mechatronics - Perú, 2021. https://naylampmechatronics.com/sensores-temperatura-y-humedad/234-sensor-de-temperatura-analogico-lm35.html#:~:text=LM35%20es%20un%20sensor%20de,una%20precisi%C3%B3n%20de%200.5%C2%BAC. (accessed Aug. 12, 2022).
 ‌
+
 ‌>[7]
 “¿Qué es el Internet de las cosas (IoT)?,” Oracle.com, 2014. https://www.oracle.com/co/internet-of-things/what-is-iot/ (accessed Oct. 07, 2022).
 ‌
