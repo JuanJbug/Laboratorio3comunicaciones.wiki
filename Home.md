@@ -155,20 +155,31 @@ O. Weis, “Serial Port Monitor,” Electronic Team, Inc., 2022. https://www.elt
 >[4]
 E. Nieto, “Resistencias shunt. Qué son, cómo funcionan, y por qué debes conocerlas,” fidestec, Nov. 19, 2018. https://fidestec.com/blog/resistencias-shunt-que-son-como-funcionan/ (accessed Sep. 01, 2022).
 ‌
-> [5] Redacción, “Protoboard,” Descubrearduino.com, Mar. 09, 2020. https://descubrearduino.com/protoboard/ (accessed Aug. 12, 2022).‌
+>[5]
+Redacción, “Protoboard,” Descubrearduino.com, Mar. 09, 2020. https://descubrearduino.com/protoboard/ (accessed Aug. 12, 2022).‌
 
-> [6] “Sensor de Temperatura analógico LM35,” Naylamp Mechatronics - Perú, 2021. https://naylampmechatronics.com/sensores-temperatura-y-humedad/234-sensor-de-temperatura-analogico-lm35.html#:~:text=LM35%20es%20un%20sensor%20de,una%20precisi%C3%B3n%20de%200.5%C2%BAC. (accessed Aug. 12, 2022).
+>[6]
+“Sensor de Temperatura analógico LM35,” Naylamp Mechatronics - Perú, 2021. https://naylampmechatronics.com/sensores-temperatura-y-humedad/234-sensor-de-temperatura-analogico-lm35.html#:~:text=LM35%20es%20un%20sensor%20de,una%20precisi%C3%B3n%20de%200.5%C2%BAC. (accessed Aug. 12, 2022).
 ‌
-‌>[7] “¿Qué es el Internet de las cosas (IoT)?,” Oracle.com, 2014. https://www.oracle.com/co/internet-of-things/what-is-iot/ (accessed Oct. 07, 2022).
+‌>[7]
+“¿Qué es el Internet de las cosas (IoT)?,” Oracle.com, 2014. https://www.oracle.com/co/internet-of-things/what-is-iot/ (accessed Oct. 07, 2022).
 ‌
-‌>[8] “¿Qué es Wi-Fi? | Definición, significado y explicación | Verizon Fios,” Verizon.com, 2020. https://espanol.verizon.com/info/definitions/wifi/ (accessed Oct. 07, 2022).
+‌>[8]
+“¿Qué es Wi-Fi? | Definición, significado y explicación | Verizon Fios,” Verizon.com, 2020. https://espanol.verizon.com/info/definitions/wifi/ (accessed Oct. 07, 2022).
 ‌
->[9] ecarletti, “¿Qué es la comunicación serie? | Robots Didácticos,” Robots-argentina.com.ar, Jun. 20, 2020. https://robots-argentina.com.ar/didactica/que-es-la-comunicacion-serie/ (accessed Oct. 12, 2022).
+>[9]
+ecarletti, “¿Qué es la comunicación serie? | Robots Didácticos,” Robots-argentina.com.ar, Jun. 20, 2020. https://robots-argentina.com.ar/didactica/que-es-la-comunicacion-serie/ (accessed Oct. 12, 2022).
 
->[10] GitHub, “¿Qué es MQTT? Su importancia como protocolo IoT,” Luis Llamas, Apr. 17, 2019. https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/ (accessed Oct. 12, 2022).
+
+>[10]
+GitHub, “¿Qué es MQTT? Su importancia como protocolo IoT,” Luis Llamas, Apr. 17, 2019. https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/ (accessed Oct. 12, 2022).
 ‌
->[11] J. Beningo, “Cómo seleccionar y usar el módulo ESP32 con Wi-Fi/Bluetooth adecuado para una aplicación de IoT industrial,” Digi-Key Electronics, Jan. 21, 2020. https://www.digikey.com/es/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module (accessed Oct. 12, 2022).
+
+>[11]
+J. Beningo, “Cómo seleccionar y usar el módulo ESP32 con Wi-Fi/Bluetooth adecuado para una aplicación de IoT industrial,” Digi-Key Electronics, Jan. 21, 2020. https://www.digikey.com/es/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module (accessed Oct. 12, 2022).
 ‌
-‌>[12] Createc3D, “Kit de sensores de gas MQ para Arduino,” CREATEC4 S.C.A., 2022. https://createc3d.com/es/productos/1288-kit-sensores-de-gas-mq.html (accessed Oct. 12, 2022).
+
+‌>[12]
+Createc3D, “Kit de sensores de gas MQ para Arduino,” CREATEC4 S.C.A., 2022. https://createc3d.com/es/productos/1288-kit-sensores-de-gas-mq.html (accessed Oct. 12, 2022).
 ‌
 ‌
