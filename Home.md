@@ -118,26 +118,12 @@ Es un sensor electroquímicos y varia su resistencia al exponerse a determinados
 **Módulo Bluetooth:** El Módulo Bluetoothse utiliza como instruemento para soportar conexiones inalámbricas a través del protocolo “Bluetooth”. En este caso se comporta como esclavo o maestro, lo que sirve para la conexión. Si algún dispositivo se conecta, el modulo transmite a este todos los datos que recibe desde un microcontrolador y viceversa. [7]
 >![image](https://user-images.githubusercontent.com/111095716/190724009-39bc5c75-6eb4-4452-a068-022a362a9c38.png)
 
-## Resultados
+## Resultados y conclusiones
+
+
 
 **Código ESP32**
 
-![image](https://user-images.githubusercontent.com/111095716/194628337-9924d1d8-ce86-4f85-a5c3-df378e23a3ec.png)
-
-![image](https://user-images.githubusercontent.com/111095716/194628699-e2aa8150-6809-452c-88ea-e9498c6ece9d.png)
-
-![image](https://user-images.githubusercontent.com/111095716/194628840-eb5a7f05-c4ee-444a-aa80-bfed0f1d8906.png)
-
-![image](https://user-images.githubusercontent.com/111095716/194629388-310c605b-948f-4691-bb3c-67ff741b5ed9.png)
-
-![image](https://user-images.githubusercontent.com/111095716/194629688-dff247d8-16e3-47d2-b001-34f18a56b241.png)
-
-![image](https://user-images.githubusercontent.com/111095716/194629898-768219b6-283f-4592-81b0-e12c60d1f245.png)
-
-![image](https://user-images.githubusercontent.com/111095716/194630026-44e742eb-0f7b-4502-8f3a-fc2f07ee0b19.png)
-
-**Video:**
-https://www.youtube.com/watch?v=s&ab_channel=JuanJoseMartinezParra
 
 ## Conclusiones
 
@@ -183,5 +169,8 @@ J. Beningo, “Cómo seleccionar y usar el módulo ESP32 con Wi-Fi/Bluetooth ade
 
 ‌>[12]
 Createc3D, “Kit de sensores de gas MQ para Arduino,” CREATEC4 S.C.A., 2022. https://createc3d.com/es/productos/1288-kit-sensores-de-gas-mq.html (accessed Oct. 12, 2022).
+‌
+>[13]
+Neus Galobart, “Calidad del aire interior y supervisión del CO2,” Fontgas, Sep. 16, 2020. https://www.fontgas.com/blog/calidad-del-aire-y-supervision-del-co2/ (accessed Oct. 21, 2022).
 ‌
 ‌
