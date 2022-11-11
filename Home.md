@@ -127,8 +127,11 @@ La comunicación establecida para mostrar datos en Ubidots requiere de una ciert
 
 ![image](https://user-images.githubusercontent.com/111095716/197284792-47574767-4d48-4815-98e7-7c707476bcaa.png)
 
->Figura 2
+>Figura 2 configuración sensor
 
+![image](https://user-images.githubusercontent.com/111095716/197284792-47574767-4d48-4815-98e7-7c707476bcaa.png)
+
+> Figura 3 código obtención datos sensor MQ135
 
 
 ## Bibliografía
